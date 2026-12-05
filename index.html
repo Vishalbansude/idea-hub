@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Idea Hub | VPKBIET, Baramati</title>
+<meta name="description" content="Idea Hub is a student community at VPKBIET, Baramati that turns ideas into working projects.">
+<meta property="og:title" content="Idea Hub | VPKBIET, Baramati">
+<meta property="og:description" content="A student community that turns ideas into working projects.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0A1530;--navy2:#13245A;--amber:#FFB020;--sky:#7CC4FF;--text:#EAF0FF;--muted:#A9B6D6;--line:rgba(234,240,255,.14)}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{font:400 17px/1.65 "DM Sans",system-ui,sans-serif;color:var(--text);background:linear-gradient(170deg,var(--navy),var(--navy2) 60%,#0D1A42);background-attachment:fixed;overflow-x:hidden}
+h1,h2,h3,.logo{font-family:"Sora","DM Sans",system-ui,sans-serif}
+a{color:inherit}
+a:focus-visible,button:focus-visible{outline:3px solid var(--amber);outline-offset:3px}
+nav{position:sticky;top:0;z-index:10;display:flex;justify-content:space-between;align-items:center;padding:14px clamp(18px,5vw,56px);background:rgba(10,21,48,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.logo{font-weight:800;font-size:1.2rem;text-decoration:none}
+.logo span{color:var(--amber)}
+nav ul{display:flex;gap:26px;list-style:none;padding:0}
+nav ul a{text-decoration:none;color:var(--muted);font-weight:500}
+nav ul a:hover{color:var(--text)}
+section{max-width:1160px;margin:0 auto;padding:88px clamp(18px,5vw,56px)}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:20px;align-items:center;min-height:calc(100vh - 62px);padding-top:30px;padding-bottom:30px}
+.hero h1{font-size:clamp(2.4rem,6vw,4.4rem);line-height:1.05;font-weight:800;letter-spacing:-.025em}
+.hero h1 em{font-style:normal;color:var(--amber)}
+.hero p{color:var(--muted);font-size:1.15rem;max-width:44ch;margin:20px 0 30px}
+.where{display:inline-block;border:1px solid var(--line);border-radius:99px;padding:6px 16px;color:var(--sky);font-weight:500;font-size:.95rem;margin-bottom:22px}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{font:700 16px "DM Sans",sans-serif;padding:13px 26px;border-radius:12px;text-decoration:none;border:2px solid var(--amber);color:var(--text)}
+.btn.fill{background:var(--amber);color:#1A1200}
+.vis{height:min(520px,60vh);position:relative}
+#gl{width:100%;height:100%;display:block}
+h2{font-size:clamp(1.8rem,4vw,2.6rem);font-weight:800;letter-spacing:-.02em;margin-bottom:12px}
+.lead{color:var(--muted);max-width:56ch;margin-bottom:34px}
+.about{display:grid;grid-template-columns:1.2fr 1fr;gap:36px;align-items:center}
+.about img{width:100%;border-radius:20px;border:1px solid var(--line);display:block;box-shadow:0 24px 60px rgba(0,0,0,.35)}
+.facts{display:grid;gap:14px;margin-top:22px}
+.facts div{border-left:3px solid var(--amber);padding-left:14px;color:var(--muted)}
+.facts b{display:block;color:var(--text);font-family:"Sora",sans-serif;font-weight:700}
+.projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.card{background:rgba(234,240,255,.06);border:1px solid var(--line);border-radius:20px;padding:26px;display:flex;flex-direction:column;gap:10px;transition:transform .2s,border-color .2s}
+.card:hover{transform:translateY(-4px);border-color:var(--amber)}
+.card h3{font-size:1.35rem}
+.card p{color:var(--muted);flex:1}
+.tags{display:flex;gap:6px;flex-wrap:wrap}
+.tags span{font-size:.82rem;border:1px solid var(--line);border-radius:99px;padding:2px 11px;color:var(--sky)}
+.card a,.card .soon{margin-top:8px;font-weight:700;text-decoration:none;color:var(--amber)}
+.card .soon{color:var(--muted);font-weight:500}
+.card.more{border-style:dashed;background:transparent;justify-content:center}
+.contact{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.contact a{display:block;background:rgba(234,240,255,.06);border:1px solid var(--line);border-radius:18px;padding:22px;text-decoration:none;transition:border-color .2s}
+.contact a:hover{border-color:var(--amber)}
+.contact small{display:block;color:var(--muted);font-size:.9rem}
+.contact b{font-family:"Sora",sans-serif;font-size:1.08rem;word-break:break-word}
+footer{border-top:1px solid var(--line);text-align:center;padding:28px 20px;color:var(--muted);font-size:.93rem}
+@media(max-width:860px){.hero,.about{grid-template-columns:1fr}.hero{min-height:0}.vis{height:340px;order:-1}nav ul{display:none}}
+@media(prefers-reduced-motion:reduce){.card{transition:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav>
+  <a class="logo" href="#top">Idea<span>Hub</span></a>
+  <ul><li><a href="#about">About</a></li><li><a href="#projects">Projects</a></li><li><a href="#contact">Contact</a></li></ul>
+</nav>
+
+<main id="top">
+  <section class="hero">
+    <div>
+      <span class="where">VPKBIET, Baramati</span>
+      <h1>Where student ideas become <em>real projects</em>.</h1>
+      <p>Idea Hub is a student community that learns by building. We plan, design, code and ship projects together.</p>
+      <div class="btns"><a class="btn fill" href="#projects">View our projects</a><a class="btn" href="#contact">Get in touch</a></div>
+    </div>
+    <div class="vis"><canvas id="gl" role="img" aria-label="Rotating 3D idea network"></canvas></div>
+  </section>
+
+  <section id="about">
+    <div class="about">
+      <img src="team.jpeg" alt="A group of Idea Hub students sit shoulder to shoulder on a classroom desk, smiling at the camera. They are in a bright classroom with chalkboards behind them; their relaxed, cheerful pose conveys camaraderie." width="1600" height="900">
+      <div>
+        <h2>About Idea Hub</h2>
+        <p class="lead">We are students of VPKBIET, Baramati who believe the best way to learn is to build something real and share it with others.</p>
+        <div class="facts">
+          <div><b>Learn together</b>Skills grow faster when a team solves problems side by side.</div>
+          <div><b>Build in the open</b>Every project is shared online so others can see and use it.</div>
+          <div><b>Grow as a community</b>New ideas and new members are always welcome.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Our projects</h2>
+    <p class="lead">What the team has built so far.</p>
+    <div class="projects" id="plist"></div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact us</h2>
+    <p class="lead">Want to collaborate, join the community or ask about a project? Reach out.</p>
+    <div class="contact">
+      <a href="mailto:Ideahub2008@gmail.com"><small>Email</small><b>Ideahub2008@gmail.com</b></a>
+      <a href="tel:+919890802740"><small>Call</small><b>+91 98908 02740</b></a>
+      <a href="tel:+919322470594"><small>Call</small><b>+91 93224 70594</b></a>
+      <a href="https://www.linkedin.com/in/vishal-bansude-2b3804431" target="_blank" rel="noopener"><small>LinkedIn</small><b>Connect with us</b></a>
+    </div>
+  </section>
+</main>
+<footer>© 2026 Idea Hub, VPKBIET, Baramati. All rights reserved.</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+/* ---- Edit your projects here. Add "url" with the Vercel link when it is live. ---- */
+const PROJECTS=[
+  {name:"Messmate",desc:"A hostel mess companion with the daily menu, meal skipping, ratings and bill estimates.",tags:["Web","3D UI"],url:""},
+  {name:"Vajra",desc:"An Idea Hub project. Full details coming soon.",tags:["Project"],url:""},
+  {name:"Student Hub",desc:"An Idea Hub project for students. Full details coming soon.",tags:["Project"],url:""}
+];
+document.getElementById("plist").innerHTML=PROJECTS.map(p=>`<article class="card"><h3>${p.name}</h3><div class="tags">${p.tags.map(t=>`<span>${t}</span>`).join("")}</div><p>${p.desc}</p>${p.url?`<a href="${p.url}" target="_blank" rel="noopener">View project</a>`:`<span class="soon">Live link coming soon</span>`}</article>`).join("")
+ +`<article class="card more"><h3>More on the way</h3><p>We are always building. Follow along for new releases.</p></article>`;
+
+/* ---- 3D idea network ---- */
+(function(){
+  if(!window.THREE)return;
+  const cv=document.getElementById("gl"),box=cv.parentElement;
+  const r=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true});
+  r.setPixelRatio(Math.min(devicePixelRatio,2));
+  const scene=new THREE.Scene(),cam=new THREE.PerspectiveCamera(45,1,.1,50);cam.position.z=8;
+  const g=new THREE.Group();scene.add(g);
+  const wire=new THREE.Mesh(new THREE.IcosahedronGeometry(2.1,1),new THREE.MeshBasicMaterial({color:0xFFB020,wireframe:true,transparent:true,opacity:.6}));
+  const outer=new THREE.Mesh(new THREE.IcosahedronGeometry(2.9,2),new THREE.MeshBasicMaterial({color:0x7CC4FF,wireframe:true,transparent:true,opacity:.16}));
+  const core=new THREE.Mesh(new THREE.SphereGeometry(.85,32,24),new THREE.MeshBasicMaterial({color:0xFFD27A}));
+  const glow=new THREE.Mesh(new THREE.SphereGeometry(1.25,32,24),new THREE.MeshBasicMaterial({color:0xFFB020,transparent:true,opacity:.18}));
+  g.add(wire,outer,core,glow);
+  const n=260,pos=new Float32Array(n*3);
+  for(let i=0;i<n;i++){const u=Math.random()*2-1,a=Math.random()*Math.PI*2,rad=3.3+Math.random()*1.5,s=Math.sqrt(1-u*u);pos[i*3]=rad*s*Math.cos(a);pos[i*3+1]=rad*u;pos[i*3+2]=rad*s*Math.sin(a);}
+  const pg=new THREE.BufferGeometry();pg.setAttribute("position",new THREE.BufferAttribute(pos,3));
+  const pts=new THREE.Points(pg,new THREE.PointsMaterial({color:0x7CC4FF,size:.07,transparent:true,opacity:.85}));g.add(pts);
+  let mx=0,my=0,t=0;const still=matchMedia("(prefers-reduced-motion: reduce)").matches;
+  addEventListener("mousemove",e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5;});
+  function size(){const w=box.clientWidth,h=box.clientHeight;r.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix();}
+  addEventListener("resize",size);size();
+  (function tick(){
+    if(!still)t+=.01;
+    wire.rotation.y=t*.6;wire.rotation.x=t*.3;outer.rotation.y=-t*.25;pts.rotation.y=t*.12;
+    core.scale.setScalar(1+Math.sin(t*3)*.06);glow.scale.setScalar(1+Math.sin(t*3)*.1);
+    g.rotation.y+=(mx*.9-g.rotation.y)*.05;g.rotation.x+=(my*.6-g.rotation.x)*.05;
+    r.render(scene,cam);requestAnimationFrame(tick);
+  })();
+})();
+</script>
+</body>
+</html>
